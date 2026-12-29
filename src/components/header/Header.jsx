@@ -8,8 +8,8 @@ const Header = () => {
         <h1>Dana Acosta Castillo</h1>
 
         <h2>
-          Científica de Datos e <br />
-          Investigadora
+          Científica de Datos y <br />
+          Filósofa
         </h2>
 
         <p>

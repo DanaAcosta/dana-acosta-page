@@ -9,9 +9,9 @@ const Cv = () => {
 
         {/* GLOBANT */}
         <div className="experience-item">
-          <h3>Globant</h3>
+          <h3>Globant Gut</h3>
           <p className="experience-meta">
-            Data, Analytics and MarTech Trainee · Abr 2026 – Actualidad
+            Data, Analytics and Martech · Abr 2026 – Actualidad
           </p>
 
           <ul>

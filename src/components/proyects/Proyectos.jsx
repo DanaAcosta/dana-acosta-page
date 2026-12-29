@@ -12,6 +12,42 @@ const Projects = () => {
           tecnología y análisis con impacto real.
         </p>
 
+        {/* PROJECT 0 - INSTAGRAM */}
+        <article className="project-card">
+          <div className="project-content">
+            <div className="project-text">
+              <h3>Casi Nada</h3>
+
+              <p className="project-description">
+                Espacio en Instagram para documentar mi proceso creativo y mis reflexiones
+                filosóficas sobre la tecnología, compartiendo ideas en desarrollo y lo que
+                voy aprendiendo en el camino.
+              </p>
+
+              <p className="project-role">
+                <strong>Mi rol:</strong> creación de contenido, escritura y diseño visual.
+              </p>
+
+              <div className="project-tags">
+                <span>Instagram</span>
+                <span>Proceso creativo</span>
+                <span>Filosofía</span>
+                <span>Tecnología</span>
+              </div>
+
+              <div className="project-links">
+                <a href="https://www.instagram.com/_casidana_" target="_blank" rel="noopener noreferrer" className="btn secondary">Ver Instagram</a>
+              </div>
+
+              <div className="project-media">
+                <img
+                  src="./assets/casi.png"
+                />
+              </div>
+            </div>
+          </div>
+        </article>
+
         {/* PROJECT 1 */}
         <article className="project-card">
           <div className="project-content">
@@ -46,6 +82,7 @@ const Projects = () => {
         </div>
           </div>
         </article>
+
         {/* PROJECT 2 */}
         <article className="project-card">
           <div className="project-content">

@@ -1,14 +1,14 @@
 {
   "files": {
     "main.css": "/dana-acosta-page/static/css/main.41e4f7de.css",
-    "main.js": "/dana-acosta-page/static/js/main.54566150.js",
+    "main.js": "/dana-acosta-page/static/js/main.4d9263a5.js",
     "static/media/circuit.png": "/dana-acosta-page/static/media/circuit.f3f80e0ffb0e8158e99b.png",
     "index.html": "/dana-acosta-page/index.html",
     "main.41e4f7de.css.map": "/dana-acosta-page/static/css/main.41e4f7de.css.map",
-    "main.54566150.js.map": "/dana-acosta-page/static/js/main.54566150.js.map"
+    "main.4d9263a5.js.map": "/dana-acosta-page/static/js/main.4d9263a5.js.map"
   },
   "entrypoints": [
     "static/css/main.41e4f7de.css",
-    "static/js/main.54566150.js"
+    "static/js/main.4d9263a5.js"
   ]
 }

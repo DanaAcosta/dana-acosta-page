@@ -12,7 +12,7 @@ const Projects = () => {
           tecnología y análisis con impacto real.
         </p>
 
-        {/* PROJECT 0 - INSTAGRAM */}
+                {/* PROJECT 0 - INSTAGRAM */}
         <article className="project-card">
           <div className="project-content">
             <div className="project-text">
@@ -38,12 +38,13 @@ const Projects = () => {
               <div className="project-links">
                 <a href="https://www.instagram.com/_casidana_" target="_blank" rel="noopener noreferrer" className="btn secondary">Ver Instagram</a>
               </div>
+            </div>
 
-              <div className="project-media">
-                <img
-                  src="./assets/casi.png"
-                />
-              </div>
+            <div className="project-media">
+              <img
+                src="./assets/casi.png"
+                alt="Casi Nada, proyecto de Instagram"
+              />
             </div>
           </div>
         </article>

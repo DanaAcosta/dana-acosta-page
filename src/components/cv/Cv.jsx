@@ -47,9 +47,9 @@ const Cv = () => {
 
         {/* INVESTIGACIÓN */}
         <div className="experience-item">
-          <h3>Investigación académica</h3>
+          <h3>Investigación Académica</h3>
           <p className="experience-meta">
-            Matemáticas aplicadas, ciencia de datos y tecnología · 2022 – presente
+            Matemáticas aplicadas, ciencia de datos y tecnología · 2022 – 2025
           </p>
 
           <p>
